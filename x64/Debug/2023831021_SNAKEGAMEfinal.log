@@ -1,0 +1,6 @@
+﻿  TASK_201.cpp
+C:\Users\HP\source\2023831021_SNAKEGAMEfinal\2023831021_SNAKEGAMEfinal\TASK_201.cpp(73,75): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\HP\source\2023831021_SNAKEGAMEfinal\2023831021_SNAKEGAMEfinal\TASK_201.cpp(73,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\HP\source\2023831021_SNAKEGAMEfinal\2023831021_SNAKEGAMEfinal\TASK_201.cpp(77,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\HP\source\2023831021_SNAKEGAMEfinal\2023831021_SNAKEGAMEfinal\TASK_201.cpp(77,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  2023831021_SNAKEGAMEfinal.vcxproj -> C:\Users\HP\source\2023831021_SNAKEGAMEfinal\x64\Debug\2023831021_SNAKEGAMEfinal.exe
